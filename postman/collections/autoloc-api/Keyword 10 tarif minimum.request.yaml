@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 10 - Tarif supérieur ou égal à un montant'
+method: GET
+url: '{{base_url}}/api/vehicules/search/tarif-minimum?tarif=80'
+order: 7000

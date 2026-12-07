@@ -79,4 +79,9 @@ public class VehiculeController {
     public List<Vehicule> findByTarifInferieur(@RequestParam BigDecimal tarif) {
         return vehiculeService.findByTarifInferieur(tarif);
     }
+
+    @GetMapping("/search/tarif-minimum")
+    public List<Vehicule> findByTarifMinimum(@RequestParam BigDecimal tarif) {
+        return vehiculeService.findByTarifMinimum(tarif);
+    }
 }
