@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Supprimer un véhicule'
+method: DELETE
+url: '{{base_url}}/api/vehicules/{{vehicule_id}}'
+order: 5000

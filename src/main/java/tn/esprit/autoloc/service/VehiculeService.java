@@ -1,0 +1,43 @@
+package tn.esprit.autoloc.service;
+
+import lombok.RequiredArgsConstructor;
+import org.springframework.http.HttpStatus;
+import org.springframework.stereotype.Service;
+import org.springframework.web.server.ResponseStatusException;
+import tn.esprit.autoloc.domain.Vehicule;
+import tn.esprit.autoloc.repository.VehiculeRepository;
+
+import java.util.List;
+
+@Service
+@RequiredArgsConstructor
+public class VehiculeService {
+
+    private final VehiculeRepository vehiculeRepository;
+
+    public List<Vehicule> findAll() {
+        return vehiculeRepository.findAll();
+    }
+
+    public Vehicule findById(Long id) {
+        return vehiculeRepository.findById(id)
+                .orElseThrow(() -> new ResponseStatusException(
+                        HttpStatus.NOT_FOUND, "Vehicule not found: " + id));
+    }
+
+    public Vehicule create(Vehicule vehicule) {
+        vehicule.setIdVehicule(null);
+        return vehiculeRepository.save(vehicule);
+    }
+
+    public Vehicule update(Long id, Vehicule vehicule) {
+        Vehicule existing = findById(id);
+        vehicule.setIdVehicule(existing.getIdVehicule());
+        return vehiculeRepository.save(vehicule);
+    }
+
+    public void delete(Long id) {
+        Vehicule existing = findById(id);
+        vehiculeRepository.delete(existing);
+    }
+}

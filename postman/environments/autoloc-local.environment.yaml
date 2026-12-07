@@ -1,0 +1,8 @@
+name: Autoloc Local
+values:
+  - key: base_url
+    value: 'http://localhost:8081'
+    enabled: true
+  - key: vehicule_id
+    value: '1'
+    enabled: true

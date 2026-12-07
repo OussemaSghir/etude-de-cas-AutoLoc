@@ -1,0 +1,19 @@
+$kind: http-request
+name: 'Modifier un véhicule'
+method: PUT
+url: '{{base_url}}/api/vehicules/{{vehicule_id}}'
+order: 4000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "immatriculation": "123-TUN-456",
+      "marque": "Toyota",
+      "modele": "Corolla",
+      "categorie": "BERLINE",
+      "tarifJournalier": 150.00,
+      "statut": "DISPONIBLE"
+    }

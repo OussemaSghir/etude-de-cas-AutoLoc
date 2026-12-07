@@ -1,0 +1,19 @@
+$kind: http-request
+name: 'Créer un véhicule'
+method: POST
+url: '{{base_url}}/api/vehicules'
+order: 3000
+headers:
+  - key: Content-Type
+    value: application/json
+body:
+  type: json
+  content: |-
+    {
+      "immatriculation": "123-TUN-456",
+      "marque": "Toyota",
+      "modele": "Corolla",
+      "categorie": "BERLINE",
+      "tarifJournalier": 120.00,
+      "statut": "DISPONIBLE"
+    }

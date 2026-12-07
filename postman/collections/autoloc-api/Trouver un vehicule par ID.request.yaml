@@ -1,0 +1,8 @@
+$kind: http-request
+name: 'Trouver un véhicule par ID'
+method: GET
+url: '{{base_url}}/api/vehicules/{{vehicule_id}}'
+order: 2000
+pathVariables:
+  - key: vehicule_id
+    value: '1'
