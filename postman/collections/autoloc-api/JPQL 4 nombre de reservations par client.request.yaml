@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'JPQL 4 - Nombre de réservations par client'
+method: GET
+url: '{{base_url}}/api/clients/stats/reservations'
+order: 8400
