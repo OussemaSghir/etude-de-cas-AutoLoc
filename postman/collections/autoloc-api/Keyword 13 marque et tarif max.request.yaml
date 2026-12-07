@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 13 - Marque et tarif inférieur à un montant'
+method: GET
+url: '{{base_url}}/api/vehicules/search/marque-et-tarif-max?marque=Renault&tarif=100'
+order: 7300

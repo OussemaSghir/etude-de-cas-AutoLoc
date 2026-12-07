@@ -83,4 +83,8 @@ public class VehiculeService {
     public List<Vehicule> findByCategories(java.util.Collection<CategorieVehicule> categories) {
         return vehiculeRepository.findByCategorieIn(categories);
     }
+
+    public List<Vehicule> findByMarqueAndTarifInferieur(String marque, BigDecimal tarif) {
+        return vehiculeRepository.findByMarqueAndTarifJournalierLessThan(marque, tarif);
+    }
 }

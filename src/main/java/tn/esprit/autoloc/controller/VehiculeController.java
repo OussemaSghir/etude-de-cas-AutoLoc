@@ -96,4 +96,10 @@ public class VehiculeController {
     public List<Vehicule> findByCategories(@RequestParam List<CategorieVehicule> categories) {
         return vehiculeService.findByCategories(categories);
     }
+
+    @GetMapping("/search/marque-et-tarif-max")
+    public List<Vehicule> findByMarqueAndTarifInferieur(@RequestParam String marque,
+                                                        @RequestParam BigDecimal tarif) {
+        return vehiculeService.findByMarqueAndTarifInferieur(marque, tarif);
+    }
 }

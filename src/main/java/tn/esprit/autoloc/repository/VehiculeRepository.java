@@ -29,4 +29,6 @@ public interface VehiculeRepository extends JpaRepository<Vehicule, Long> {
     List<Vehicule> findByMarqueAndStatut(String marque, StatutVehicule statut);
 
     List<Vehicule> findByCategorieIn(Collection<CategorieVehicule> categories);
+
+    List<Vehicule> findByMarqueAndTarifJournalierLessThan(String marque, BigDecimal tarif);
 }
