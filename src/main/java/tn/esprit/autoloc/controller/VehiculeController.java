@@ -53,4 +53,9 @@ public class VehiculeController {
     public List<Vehicule> findByCategorie(@RequestParam CategorieVehicule categorie) {
         return vehiculeService.findByCategorie(categorie);
     }
+
+    @GetMapping("/search/disponibles")
+    public List<Vehicule> findDisponibles() {
+        return vehiculeService.findDisponibles();
+    }
 }

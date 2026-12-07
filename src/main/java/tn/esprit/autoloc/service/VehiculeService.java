@@ -9,6 +9,7 @@ import tn.esprit.autoloc.repository.VehiculeRepository;
 
 import java.util.List;
 import tn.esprit.autoloc.domain.CategorieVehicule;
+import tn.esprit.autoloc.domain.StatutVehicule;
 
 @Service
 @RequiredArgsConstructor
@@ -48,5 +49,9 @@ public class VehiculeService {
 
     public List<Vehicule> findByCategorie(CategorieVehicule categorie) {
         return vehiculeRepository.findByCategorie(categorie);
+    }
+
+    public List<Vehicule> findDisponibles() {
+        return vehiculeRepository.findByStatut(StatutVehicule.DISPONIBLE);
     }
 }

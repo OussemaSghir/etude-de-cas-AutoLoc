@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 3 - Véhicules disponibles'
+method: GET
+url: '{{base_url}}/api/vehicules/search/disponibles'
+order: 6300
