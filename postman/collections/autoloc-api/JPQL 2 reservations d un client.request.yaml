@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'JPQL 2 - Réservations d'un client'
+method: GET
+url: '{{base_url}}/api/reservations/client/1'
+order: 8200

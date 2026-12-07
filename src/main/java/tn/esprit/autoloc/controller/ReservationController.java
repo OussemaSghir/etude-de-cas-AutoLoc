@@ -11,6 +11,7 @@ import tn.esprit.autoloc.service.ReservationService;
 
 import java.time.LocalDate;
 import java.util.List;
+import org.springframework.web.bind.annotation.PathVariable;
 
 @RestController
 @RequestMapping("/api/reservations")
@@ -29,5 +30,10 @@ public class ReservationController {
     public List<Reservation> findByDateFinBefore(
             @RequestParam @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate date) {
         return reservationService.findByDateFinBefore(date);
+    }
+
+    @GetMapping("/client/{idClient}")
+    public List<Reservation> getReservationsByClient(@PathVariable Long idClient) {
+        return reservationService.getReservationsByClient(idClient);
     }
 }

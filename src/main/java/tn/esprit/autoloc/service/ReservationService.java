@@ -21,4 +21,8 @@ public class ReservationService {
     public List<Reservation> findByDateFinBefore(LocalDate date) {
         return reservationRepository.findByDateFinBefore(date);
     }
+
+    public List<Reservation> getReservationsByClient(Long idClient) {
+        return reservationRepository.getReservationsByClient(idClient);
+    }
 }
