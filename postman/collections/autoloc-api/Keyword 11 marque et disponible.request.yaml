@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 11 - Marque et statut DISPONIBLE'
+method: GET
+url: '{{base_url}}/api/vehicules/search/marque-et-statut?marque=Renault&statut=DISPONIBLE'
+order: 7100
