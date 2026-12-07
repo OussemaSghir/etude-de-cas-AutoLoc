@@ -40,4 +40,8 @@ public class VehiculeService {
         Vehicule existing = findById(id);
         vehiculeRepository.delete(existing);
     }
+
+    public List<Vehicule> findByMarque(String marque) {
+        return vehiculeRepository.findByMarque(marque);
+    }
 }

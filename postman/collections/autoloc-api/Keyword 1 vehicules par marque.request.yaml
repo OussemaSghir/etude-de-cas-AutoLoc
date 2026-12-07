@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 1 - Véhicules par marque'
+method: GET
+url: '{{base_url}}/api/vehicules/search/marque?marque=Renault'
+order: 6100

@@ -42,4 +42,9 @@ public class VehiculeController {
     public void delete(@PathVariable Long id) {
         vehiculeService.delete(id);
     }
+
+    @GetMapping("/search/marque")
+    public List<Vehicule> findByMarque(@RequestParam String marque) {
+        return vehiculeService.findByMarque(marque);
+    }
 }
