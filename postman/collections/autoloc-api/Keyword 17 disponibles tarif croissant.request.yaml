@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 17 - Disponibles classés par tarif croissant'
+method: GET
+url: '{{base_url}}/api/vehicules/search/disponibles-par-tarif'
+order: 7700

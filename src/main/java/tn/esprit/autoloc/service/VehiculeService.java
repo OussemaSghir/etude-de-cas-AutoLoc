@@ -87,4 +87,8 @@ public class VehiculeService {
     public List<Vehicule> findByMarqueAndTarifInferieur(String marque, BigDecimal tarif) {
         return vehiculeRepository.findByMarqueAndTarifJournalierLessThan(marque, tarif);
     }
+
+    public List<Vehicule> findDisponiblesParTarifCroissant() {
+        return vehiculeRepository.findByStatutOrderByTarifJournalierAsc(StatutVehicule.DISPONIBLE);
+    }
 }

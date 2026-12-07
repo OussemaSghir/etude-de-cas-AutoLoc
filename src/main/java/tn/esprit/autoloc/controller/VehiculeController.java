@@ -102,4 +102,9 @@ public class VehiculeController {
                                                         @RequestParam BigDecimal tarif) {
         return vehiculeService.findByMarqueAndTarifInferieur(marque, tarif);
     }
+
+    @GetMapping("/search/disponibles-par-tarif")
+    public List<Vehicule> findDisponiblesParTarifCroissant() {
+        return vehiculeService.findDisponiblesParTarifCroissant();
+    }
 }
