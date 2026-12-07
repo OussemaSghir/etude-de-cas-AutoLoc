@@ -63,4 +63,9 @@ public class VehiculeController {
     public List<Vehicule> findByMarqueContaining(@RequestParam String marque) {
         return vehiculeService.findByMarqueContaining(marque);
     }
+
+    @GetMapping("/search/modele-prefixe")
+    public List<Vehicule> findByModeleStartingWith(@RequestParam String modele) {
+        return vehiculeService.findByModeleStartingWith(modele);
+    }
 }

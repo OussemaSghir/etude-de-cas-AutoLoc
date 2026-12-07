@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 6 - Modèle commençant par une chaine'
+method: GET
+url: '{{base_url}}/api/vehicules/search/modele-prefixe?modele=Clio'
+order: 6600
