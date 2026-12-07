@@ -24,4 +24,10 @@ public class ReservationController {
             @RequestParam @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate date) {
         return reservationService.findByDateDebutAfter(date);
     }
+
+    @GetMapping("/search/fin-avant")
+    public List<Reservation> findByDateFinBefore(
+            @RequestParam @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate date) {
+        return reservationService.findByDateFinBefore(date);
+    }
 }

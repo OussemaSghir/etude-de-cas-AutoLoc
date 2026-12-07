@@ -17,4 +17,8 @@ public class ReservationService {
     public List<Reservation> findByDateDebutAfter(LocalDate date) {
         return reservationRepository.findByDateDebutAfter(date);
     }
+
+    public List<Reservation> findByDateFinBefore(LocalDate date) {
+        return reservationRepository.findByDateFinBefore(date);
+    }
 }

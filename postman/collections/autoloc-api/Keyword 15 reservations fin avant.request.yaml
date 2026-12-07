@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 15 - Réservations dont la fin est avant une date'
+method: GET
+url: '{{base_url}}/api/reservations/search/fin-avant?date=2026-12-31'
+order: 7500
