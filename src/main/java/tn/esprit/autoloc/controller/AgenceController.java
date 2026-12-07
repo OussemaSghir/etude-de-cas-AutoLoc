@@ -26,4 +26,9 @@ public class AgenceController {
     public List<Agence> findByNomEndingWith(@RequestParam String suffixe) {
         return agenceService.findByNomEndingWith(suffixe);
     }
+
+    @GetMapping("/stats/vehicules")
+    public List<Object[]> countVehiculesByAgence() {
+        return agenceService.countVehiculesByAgence();
+    }
 }

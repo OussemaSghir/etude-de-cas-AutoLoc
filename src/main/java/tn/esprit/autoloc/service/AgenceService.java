@@ -20,4 +20,8 @@ public class AgenceService {
     public List<Agence> findByNomEndingWith(String suffixe) {
         return agenceRepository.findByNomEndingWith(suffixe);
     }
+
+    public List<Object[]> countVehiculesByAgence() {
+        return agenceRepository.countVehiculesByAgence();
+    }
 }

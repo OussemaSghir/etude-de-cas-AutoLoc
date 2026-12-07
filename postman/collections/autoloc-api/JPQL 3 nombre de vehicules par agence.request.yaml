@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'JPQL 3 - Nombre de véhicules par agence'
+method: GET
+url: '{{base_url}}/api/agences/stats/vehicules'
+order: 8300
