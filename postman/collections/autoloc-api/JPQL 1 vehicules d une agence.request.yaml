@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'JPQL 1 - Véhicules d'une agence'
+method: GET
+url: '{{base_url}}/api/vehicules/agence/1'
+order: 8100

@@ -7,6 +7,8 @@ import tn.esprit.autoloc.domain.CategorieVehicule;
 import tn.esprit.autoloc.domain.StatutVehicule;
 import java.math.BigDecimal;
 import java.util.Collection;
+import org.springframework.data.jpa.repository.Query;
+import org.springframework.data.repository.query.Param;
 
 public interface VehiculeRepository extends JpaRepository<Vehicule, Long> {
 
@@ -35,4 +37,7 @@ public interface VehiculeRepository extends JpaRepository<Vehicule, Long> {
     List<Vehicule> findByStatutOrderByTarifJournalierAsc(StatutVehicule statut);
 
     List<Vehicule> findAllByOrderByTarifJournalierDesc();
+
+    @Query("SELECT v FROM Vehicule v WHERE v.agence.idAgence = :idAgence")
+    List<Vehicule> getVehiculesByAgence(@Param("idAgence") Long idAgence);
 }

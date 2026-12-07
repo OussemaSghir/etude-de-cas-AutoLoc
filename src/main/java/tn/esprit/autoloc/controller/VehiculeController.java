@@ -11,6 +11,7 @@ import java.util.List;
 import tn.esprit.autoloc.domain.CategorieVehicule;
 import java.math.BigDecimal;
 import tn.esprit.autoloc.domain.StatutVehicule;
+import org.springframework.web.bind.annotation.PathVariable;
 
 @RestController
 @RequestMapping("/api/vehicules")
@@ -111,5 +112,10 @@ public class VehiculeController {
     @GetMapping("/search/tarif-decroissant")
     public List<Vehicule> findAllByTarifDecroissant() {
         return vehiculeService.findAllByTarifDecroissant();
+    }
+
+    @GetMapping("/agence/{idAgence}")
+    public List<Vehicule> getVehiculesByAgence(@PathVariable Long idAgence) {
+        return vehiculeService.getVehiculesByAgence(idAgence);
     }
 }
