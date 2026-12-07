@@ -107,4 +107,9 @@ public class VehiculeController {
     public List<Vehicule> findDisponiblesParTarifCroissant() {
         return vehiculeService.findDisponiblesParTarifCroissant();
     }
+
+    @GetMapping("/search/tarif-decroissant")
+    public List<Vehicule> findAllByTarifDecroissant() {
+        return vehiculeService.findAllByTarifDecroissant();
+    }
 }

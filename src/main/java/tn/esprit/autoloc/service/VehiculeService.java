@@ -91,4 +91,8 @@ public class VehiculeService {
     public List<Vehicule> findDisponiblesParTarifCroissant() {
         return vehiculeRepository.findByStatutOrderByTarifJournalierAsc(StatutVehicule.DISPONIBLE);
     }
+
+    public List<Vehicule> findAllByTarifDecroissant() {
+        return vehiculeRepository.findAllByOrderByTarifJournalierDesc();
+    }
 }

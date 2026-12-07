@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 18 - Véhicules classés par tarif décroissant'
+method: GET
+url: '{{base_url}}/api/vehicules/search/tarif-decroissant'
+order: 7800
