@@ -10,6 +10,7 @@ import tn.esprit.autoloc.repository.VehiculeRepository;
 import java.util.List;
 import tn.esprit.autoloc.domain.CategorieVehicule;
 import tn.esprit.autoloc.domain.StatutVehicule;
+import java.math.BigDecimal;
 
 @Service
 @RequiredArgsConstructor
@@ -61,5 +62,9 @@ public class VehiculeService {
 
     public List<Vehicule> findByModeleStartingWith(String modele) {
         return vehiculeRepository.findByModeleStartingWith(modele);
+    }
+
+    public List<Vehicule> findByTarifSuperieur(BigDecimal tarif) {
+        return vehiculeRepository.findByTarifJournalierGreaterThan(tarif);
     }
 }

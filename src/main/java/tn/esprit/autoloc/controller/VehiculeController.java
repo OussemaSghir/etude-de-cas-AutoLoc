@@ -9,6 +9,7 @@ import tn.esprit.autoloc.service.VehiculeService;
 
 import java.util.List;
 import tn.esprit.autoloc.domain.CategorieVehicule;
+import java.math.BigDecimal;
 
 @RestController
 @RequestMapping("/api/vehicules")
@@ -67,5 +68,10 @@ public class VehiculeController {
     @GetMapping("/search/modele-prefixe")
     public List<Vehicule> findByModeleStartingWith(@RequestParam String modele) {
         return vehiculeService.findByModeleStartingWith(modele);
+    }
+
+    @GetMapping("/search/tarif-superieur")
+    public List<Vehicule> findByTarifSuperieur(@RequestParam BigDecimal tarif) {
+        return vehiculeService.findByTarifSuperieur(tarif);
     }
 }

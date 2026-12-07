@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 8 - Tarif supérieur à un montant'
+method: GET
+url: '{{base_url}}/api/vehicules/search/tarif-superieur?tarif=100'
+order: 6800
