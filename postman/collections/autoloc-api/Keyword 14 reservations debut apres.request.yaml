@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 14 - Réservations dont le début est après une date'
+method: GET
+url: '{{base_url}}/api/reservations/search/debut-apres?date=2026-01-01'
+order: 7400

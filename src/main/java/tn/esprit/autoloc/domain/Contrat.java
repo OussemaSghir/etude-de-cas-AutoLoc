@@ -7,6 +7,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 
 @Entity
 @Table(name = "contrat")
@@ -29,8 +30,10 @@ public class Contrat {
 
     @OneToOne
     @JoinColumn(name = "id_reservation", unique = true)
+    @JsonIgnore
     private Reservation reservation;
 
     @OneToMany(mappedBy = "contrat", fetch = FetchType.LAZY)
+    @JsonIgnore
     private List<Paiement> paiements = new ArrayList<>();
 }
