@@ -8,6 +8,7 @@ import tn.esprit.autoloc.domain.Vehicule;
 import tn.esprit.autoloc.repository.VehiculeRepository;
 
 import java.util.List;
+import tn.esprit.autoloc.domain.CategorieVehicule;
 
 @Service
 @RequiredArgsConstructor
@@ -43,5 +44,9 @@ public class VehiculeService {
 
     public List<Vehicule> findByMarque(String marque) {
         return vehiculeRepository.findByMarque(marque);
+    }
+
+    public List<Vehicule> findByCategorie(CategorieVehicule categorie) {
+        return vehiculeRepository.findByCategorie(categorie);
     }
 }

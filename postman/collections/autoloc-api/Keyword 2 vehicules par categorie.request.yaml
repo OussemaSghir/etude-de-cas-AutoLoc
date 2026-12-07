@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 2 - Véhicules par catégorie'
+method: GET
+url: '{{base_url}}/api/vehicules/search/categorie?categorie=SUV'
+order: 6200

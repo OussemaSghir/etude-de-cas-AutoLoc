@@ -8,6 +8,7 @@ import tn.esprit.autoloc.domain.Vehicule;
 import tn.esprit.autoloc.service.VehiculeService;
 
 import java.util.List;
+import tn.esprit.autoloc.domain.CategorieVehicule;
 
 @RestController
 @RequestMapping("/api/vehicules")
@@ -46,5 +47,10 @@ public class VehiculeController {
     @GetMapping("/search/marque")
     public List<Vehicule> findByMarque(@RequestParam String marque) {
         return vehiculeService.findByMarque(marque);
+    }
+
+    @GetMapping("/search/categorie")
+    public List<Vehicule> findByCategorie(@RequestParam CategorieVehicule categorie) {
+        return vehiculeService.findByCategorie(categorie);
     }
 }

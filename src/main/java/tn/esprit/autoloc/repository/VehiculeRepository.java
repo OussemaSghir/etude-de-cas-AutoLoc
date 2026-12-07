@@ -3,8 +3,11 @@ package tn.esprit.autoloc.repository;
 import org.springframework.data.jpa.repository.JpaRepository;
 import tn.esprit.autoloc.domain.Vehicule;
 import java.util.List;
+import tn.esprit.autoloc.domain.CategorieVehicule;
 
 public interface VehiculeRepository extends JpaRepository<Vehicule, Long> {
 
     List<Vehicule> findByMarque(String marque);
+
+    List<Vehicule> findByCategorie(CategorieVehicule categorie);
 }
