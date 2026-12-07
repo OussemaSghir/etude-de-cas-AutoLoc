@@ -67,4 +67,8 @@ public class VehiculeService {
     public List<Vehicule> findByTarifSuperieur(BigDecimal tarif) {
         return vehiculeRepository.findByTarifJournalierGreaterThan(tarif);
     }
+
+    public List<Vehicule> findByTarifInferieur(BigDecimal tarif) {
+        return vehiculeRepository.findByTarifJournalierLessThan(tarif);
+    }
 }

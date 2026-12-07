@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 9 - Tarif inférieur à un montant'
+method: GET
+url: '{{base_url}}/api/vehicules/search/tarif-inferieur?tarif=50'
+order: 6900
