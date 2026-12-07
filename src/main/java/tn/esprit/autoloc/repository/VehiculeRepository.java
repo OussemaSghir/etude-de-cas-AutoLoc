@@ -6,6 +6,7 @@ import java.util.List;
 import tn.esprit.autoloc.domain.CategorieVehicule;
 import tn.esprit.autoloc.domain.StatutVehicule;
 import java.math.BigDecimal;
+import java.util.Collection;
 
 public interface VehiculeRepository extends JpaRepository<Vehicule, Long> {
 
@@ -26,4 +27,6 @@ public interface VehiculeRepository extends JpaRepository<Vehicule, Long> {
     List<Vehicule> findByTarifJournalierGreaterThanEqual(BigDecimal tarif);
 
     List<Vehicule> findByMarqueAndStatut(String marque, StatutVehicule statut);
+
+    List<Vehicule> findByCategorieIn(Collection<CategorieVehicule> categories);
 }

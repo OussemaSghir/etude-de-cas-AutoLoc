@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 12 - Catégories SUV ou BERLINE'
+method: GET
+url: '{{base_url}}/api/vehicules/search/categories?categories=SUV,BERLINE'
+order: 7200

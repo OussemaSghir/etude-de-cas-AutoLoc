@@ -91,4 +91,9 @@ public class VehiculeController {
                                                 @RequestParam StatutVehicule statut) {
         return vehiculeService.findByMarqueAndStatut(marque, statut);
     }
+
+    @GetMapping("/search/categories")
+    public List<Vehicule> findByCategories(@RequestParam List<CategorieVehicule> categories) {
+        return vehiculeService.findByCategories(categories);
+    }
 }

@@ -79,4 +79,8 @@ public class VehiculeService {
     public List<Vehicule> findByMarqueAndStatut(String marque, StatutVehicule statut) {
         return vehiculeRepository.findByMarqueAndStatut(marque, statut);
     }
+
+    public List<Vehicule> findByCategories(java.util.Collection<CategorieVehicule> categories) {
+        return vehiculeRepository.findByCategorieIn(categories);
+    }
 }
