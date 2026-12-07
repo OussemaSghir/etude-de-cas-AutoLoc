@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 7 - Agences dont le nom se termine par une chaine'
+method: GET
+url: '{{base_url}}/api/agences/search/nom-suffixe?suffixe=Auto'
+order: 6700

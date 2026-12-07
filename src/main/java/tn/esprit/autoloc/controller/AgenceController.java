@@ -21,4 +21,9 @@ public class AgenceController {
     public List<Agence> findByVille(@RequestParam String ville) {
         return agenceService.findByVille(ville);
     }
+
+    @GetMapping("/search/nom-suffixe")
+    public List<Agence> findByNomEndingWith(@RequestParam String suffixe) {
+        return agenceService.findByNomEndingWith(suffixe);
+    }
 }

@@ -16,4 +16,8 @@ public class AgenceService {
     public List<Agence> findByVille(String ville) {
         return agenceRepository.findByVille(ville);
     }
+
+    public List<Agence> findByNomEndingWith(String suffixe) {
+        return agenceRepository.findByNomEndingWith(suffixe);
+    }
 }
