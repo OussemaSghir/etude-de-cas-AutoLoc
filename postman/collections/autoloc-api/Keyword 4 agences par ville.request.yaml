@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 4 - Agences par ville'
+method: GET
+url: '{{base_url}}/api/agences/search/ville?ville=Tunis'
+order: 6400
