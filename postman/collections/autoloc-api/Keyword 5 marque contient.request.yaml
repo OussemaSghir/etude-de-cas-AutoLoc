@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 5 - Marque contenant une chaine'
+method: GET
+url: '{{base_url}}/api/vehicules/search/marque-contient?marque=ren'
+order: 6500

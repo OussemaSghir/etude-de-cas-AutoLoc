@@ -58,4 +58,9 @@ public class VehiculeController {
     public List<Vehicule> findDisponibles() {
         return vehiculeService.findDisponibles();
     }
+
+    @GetMapping("/search/marque-contient")
+    public List<Vehicule> findByMarqueContaining(@RequestParam String marque) {
+        return vehiculeService.findByMarqueContaining(marque);
+    }
 }
