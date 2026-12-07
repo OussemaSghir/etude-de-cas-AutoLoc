@@ -1,0 +1,5 @@
+$kind: http-request
+name: 'Keyword 16 - Maintenances dont la fin est entre deux dates'
+method: GET
+url: '{{base_url}}/api/maintenances/search/fin-entre?debut=2026-01-01&fin=2026-12-31'
+order: 7600
